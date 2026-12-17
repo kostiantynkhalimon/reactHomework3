@@ -60,4 +60,5 @@ npm run lint    # Перевірка коду за допомогою ESLint
 
 ## Посилання на демо-версію
 
-- **Демо (Vercel / Netlify):** _[Додайте посилання після деплою]_
+- **Демо (Vercel / Netlify):**
+  https://react-homework3-gamma.vercel.app
